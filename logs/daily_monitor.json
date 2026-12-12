@@ -2338,5 +2338,14 @@
     "avg_fraud_prob": 0.2768,
     "max_fraud_prob": 0.6022,
     "model_status": "healthy"
+  },
+  {
+    "date": "2026-12-12",
+    "transactions_scored": 1102,
+    "flagged_as_fraud": 0,
+    "fraud_rate_pct": 0.0,
+    "avg_fraud_prob": 0.2733,
+    "max_fraud_prob": 0.6629,
+    "model_status": "healthy"
   }
 ]
